@@ -83,26 +83,20 @@ The repository is designed to simulate realistic networking infrastructure workf
 
 # Project Structure
 
-Ripe-IPV6-Route-Collector/
+## Project Structure
 
+```text
+RIPE-IPv6-Route-Collector/
 │
-
-├── collector/
-
-├── parser/
-
-├── storage/
-
-├── analytics/
-
-├── workers/
-
-├── api/
-
-├── tests/
-
-├── data/
-
-├── logs/
-
-└── scripts/
+├── collector/       # RIPE RIS snapshot downloading
+├── parser/          # IPv6 prefix extraction and validation
+├── storage/         # Database models and persistence
+├── analytics/       # Route visibility and anomaly detection
+├── workers/         # Asynchronous processing pipeline
+├── api/             # FastAPI application and endpoints
+├── tests/           # Unit and integration tests
+├── data/            # Downloaded and processed routing data
+├── logs/            # Application and worker logs
+├── scripts/         # Utility and execution scripts
+│
+└── README.md
