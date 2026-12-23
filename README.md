@@ -20,10 +20,7 @@ The repository is designed to simulate realistic networking infrastructure workf
 
 - API exposure
 
-
-
 # Features
-
 
 ## Route Collection
 
@@ -34,8 +31,6 @@ The repository is designed to simulate realistic networking infrastructure workf
 - Handles retry and download validation
 
 - Tracks processed snapshots
-
-
 
 ## IPv6 Prefix Parsing
 
@@ -54,7 +49,6 @@ The repository is designed to simulate realistic networking infrastructure workf
 - Duplicate prevention
 
 - Collector metadata tracking
-
 
 ## Async Worker Processing
 
