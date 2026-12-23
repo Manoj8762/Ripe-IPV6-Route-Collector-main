@@ -13,34 +13,53 @@ route normalization
 database-backed storage
 analytics processing
 API exposure
+
+
+
 Features
+
+
 Route Collection
+
 Downloads RIPE RIS RIB snapshots
 Supports multiple RRC collectors
 Handles retry and download validation
 Tracks processed snapshots
+
 IPv6 Prefix Parsing
+
 Extracts IPv6 prefixes from BGP dumps
 Validates IPv6 network formats
 Normalizes compressed prefixes
+
 Storage Layer
+
 SQLAlchemy database integration
 Route persistence
 Duplicate prevention
 Collector metadata tracking
+
 Async Worker Processing
+
 Concurrent route processing
 Queue-based ingestion pipeline
 Background processing support
+
 Analytics
+
 Route visibility calculations
 Route anomaly detection
 Route flapping analysis
+
 API
+
 FastAPI-based service
 Route retrieval endpoints
 Health/status endpoints
+
+
 Project Structure
+
 Ripe-IPV6-Route-Collector/
 │
 ├── collector/
