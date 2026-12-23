@@ -1,4 +1,4 @@
-## Ripe-IPV6-Route-Collector-main
+# Ripe-IPV6-Route-Collector-main
 RIPE IPv6 Route Collector
 A production-style IPv6 route collection and analytics system built around RIPE RIS routing data.
 
@@ -25,7 +25,7 @@ API exposure
 # Features
 
 
-Route Collection
+## Route Collection
 
 Downloads RIPE RIS RIB snapshots
 
@@ -37,7 +37,7 @@ Tracks processed snapshots
 
 
 
-IPv6 Prefix Parsing
+## IPv6 Prefix Parsing
 
 Extracts IPv6 prefixes from BGP dumps
 
@@ -45,7 +45,7 @@ Validates IPv6 network formats
 
 Normalizes compressed prefixes
 
-Storage Layer
+## Storage Layer
 
 SQLAlchemy database integration
 
@@ -56,7 +56,7 @@ Duplicate prevention
 Collector metadata tracking
 
 
-Async Worker Processing
+## Async Worker Processing
 
 Concurrent route processing
 
@@ -64,7 +64,7 @@ Queue-based ingestion pipeline
 
 Background processing support
 
-Analytics
+## Analytics
 
 Route visibility calculations
 
@@ -72,7 +72,7 @@ Route anomaly detection
 
 Route flapping analysis
 
-API
+## API
 
 FastAPI-based service
 
@@ -85,19 +85,12 @@ Health/status endpoints
 
 Ripe-IPV6-Route-Collector/
 │
-
 ├── collector/
-
 ├── parser/
-
 ├── storage/
-
 ├── analytics/
-
 ├── workers/
-
 ├── api/
-
 ├── tests/
 
 ├── data/
