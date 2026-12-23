@@ -83,7 +83,7 @@ The repository is designed to simulate realistic networking infrastructure workf
 
 # Project Structure
 
-- Ripe-IPV6-Route-Collector/
+Ripe-IPV6-Route-Collector/
 
 │
 
