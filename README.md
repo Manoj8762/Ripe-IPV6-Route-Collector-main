@@ -6,19 +6,19 @@ This project downloads BGP routing snapshots from RIPE RIS collectors, extracts 
 
 The repository is designed to simulate realistic networking infrastructure workflows involving:
 
-BGP route collection
+- BGP route collection
 
-IPv6 prefix processing
+- IPv6 prefix processing
 
-async worker pipelines
+- async worker pipelines
 
-route normalization
+- route normalization
 
-database-backed storage
+- database-backed storage
 
-analytics processing
+- analytics processing
 
-API exposure
+- API exposure
 
 
 
@@ -27,63 +27,63 @@ API exposure
 
 ## Route Collection
 
-Downloads RIPE RIS RIB snapshots
+- Downloads RIPE RIS RIB snapshots
 
-Supports multiple RRC collectors
+- Supports multiple RRC collectors
 
-Handles retry and download validation
+- Handles retry and download validation
 
-Tracks processed snapshots
+- Tracks processed snapshots
 
 
 
 ## IPv6 Prefix Parsing
 
-Extracts IPv6 prefixes from BGP dumps
+- Extracts IPv6 prefixes from BGP dumps
 
-Validates IPv6 network formats
+- Validates IPv6 network formats
 
-Normalizes compressed prefixes
+- Normalizes compressed prefixes
 
 ## Storage Layer
 
-SQLAlchemy database integration
+- SQLAlchemy database integration
 
-Route persistence
+- Route persistence
 
-Duplicate prevention
+- Duplicate prevention
 
-Collector metadata tracking
+- Collector metadata tracking
 
 
 ## Async Worker Processing
 
-Concurrent route processing
+- Concurrent route processing
 
-Queue-based ingestion pipeline
+- Queue-based ingestion pipeline
 
-Background processing support
+- Background processing support
 
 ## Analytics
 
-Route visibility calculations
+- Route visibility calculations
 
-Route anomaly detection
+- Route anomaly detection
 
-Route flapping analysis
+- Route flapping analysis
 
 ## API
 
-FastAPI-based service
+- FastAPI-based service
 
-Route retrieval endpoints
+- Route retrieval endpoints
 
-Health/status endpoints
+- Health/status endpoints
 
 
 # Project Structure
 
-Ripe-IPV6-Route-Collector/
+- Ripe-IPV6-Route-Collector/
 
 │
 
